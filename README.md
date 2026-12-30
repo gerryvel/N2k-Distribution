@@ -28,7 +28,7 @@ In addition, there is surge protection for 12V and CAN bus.
 <img width="3508" height="2480" alt="grafik" src="https://github.com/user-attachments/assets/ffa3f20b-3c00-40fc-aa48-aa39ddd7f334" />
 
 - Update V2.1 add 1 M12 Connector
-- Update V2.0 add Solder-Jumper and use length 122mm for Phoenix Case UM-Basic (20mm) with left/rith covermoduls
+- Update V2.0 add Solder-Jumper and use length 122mm for Phoenix Case UM-Basic (20mm) with left/right covermoduls
 - Update V1.1 add supply 5V with Jumper 
 - Initial V1.0
 
